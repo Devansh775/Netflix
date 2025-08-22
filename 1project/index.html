@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Netflix Clone</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">NETFLIX</div>
+    <div class="mobile-menu-toggle" onclick="toggleMobileMenu()">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+    <nav>  
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="tvshow.html">TV Shows</a></li>
+        <li><a href="#movies">Movies</a></li>
+        <li><a href="#new">New & Popular</a></li>
+        <li><a href="#list">My List</a></li>
+      </ul>
+    </nav>
+    <div class="nav-right">
+      <div class="search-icon">🔍</div>
+      <div class="profile">👤</div>
+    </div>
+  </header>
+
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <h1>Stranger Things</h1>
+      <p>Season 4 is now streaming</p>
+      <div class="hero-buttons">
+        <button class="btn-primary">Watch Now</button>
+        
+      </div>
+    </div>
+  </section>
+
+  <section class="movies" id="movies">
+    <h2>Trending Now</h2>
+    <div class="movie-grid">
+      <div class="movie-card">
+        <div class="card-inner">
+          <div class="card-front">
+            <img src="ss2.jpg" alt="Stranger Things" />
+            <div class="card-overlay">
+              <h3>Stranger Things</h3>
+              <p>Sci-Fi • Drama</p>
+            </div>
+          </div>
+          <div class="card-back">
+            <h3>Stranger Things</h3>
+            <p class="movie-description">When a young boy disappears, his mother, a police chief and his friends must confront terrifying supernatural forces.</p>
+            <div class="movie-info">
+              <span class="rating">⭐ 8.7/10</span>
+              <span class="year">2016</span>
+              <span class="duration">4 Seasons</span>
+            </div>
+            <button class="watch-btn" onclick="window.open('https//www.youtube.com/watch?v=b9EkMc79ZSU','_blank')">Watch Now</button>
+          </div>
+        </div>
+      </div>
+      
+      <div class="movie-card">
+        <div class="card-inner">
+          <div class="card-front">
+            <img src="w.jpg" alt="Wednesday" />
+            <div class="card-overlay">
+           
+            </div>
+          </div>
+          <div class="card-back">
+            <h3>Wednesday</h3>
+            <p class="movie-description">Intelligent, sarcastic and a bit dead inside, Wednesday Addams investigates a murder spree.</p>
+            <div class="movie-info">
+              <span class="rating">⭐ 8.1/10</span>
+              <span class="year">2022</span>
+              <span class="duration">1 Season</span>
+            </div>
+            
+            <button class="watch-btn" onclick="window.open('https://www.youtube.com/watch?v=Q73UhUTs6y0','_blank')">Watch Now</button>
+          </div>
+        </div>
+      </div>
+                  
+      
+      <div class="movie-card">
+        <div class="card-inner">
+          <div class="card-front">
+            <img src="money.jpg" alt="Money Heist" />
+            <div class="card-overlay">
+              
+            </div>
+          </div>
+          <div class="card-back">
+            <h3>Money Heist</h3>
+            <p class="movie-description">Eight thieves take hostages and lock themselves in the Royal Mint of Spain.</p>
+            <div class="movie-info">
+              <span class="rating">⭐ 8.2/10</span>
+              <span class="year">2017</span>
+              <span class="duration">5 Seasons</span>
+            </div>
+            <button class="watch-btn" onclick="window.open('https://www.youtube.com/watch?v=htqXL94Rza4','_blank')">Watch Now</button>
+          </div>
+        </div>
+      </div>
+      <div class="movie-card">
+        <div class="card-inner">
+          <div class="card-front">
+            <img src="w.jpg" alt="Wednesday" />
+            <div class="card-overlay">
+           
+            </div>
+          </div>
+          <div class="card-back">
+            <h3>Wednesday</h3>
+            <p class="movie-description">Intelligent, sarcastic and a bit dead inside, Wednesday Addams investigates a murder spree.</p>
+            <div class="movie-info">
+              <span class="rating">⭐ 8.1/10</span>
+              <span class="year">2022</span>
+              <span class="duration">1 Season</span>
+            </div>
+            
+            <button class="watch-btn" onclick="window.open('https://www.youtube.com/watch?v=Q73UhUTs6y0','_blank')">Watch Now</button>
+          </div>
+        </div>
+      </div>
+      
+      
+      <div class="movie-card">
+        <div class="card-inner">
+          <div class="card-front">
+            <img src="d.jpg" alt="Dark" />
+            <div class="card-overlay">
+            
+            </div>
+          </div>
+          <div class="card-back">
+            <h3>Dark</h3>
+            <p class="movie-description">A missing child sets four families on a frantic hunt for answers.</p>
+            <div class="movie-info">
+              <span class="rating">⭐ 8.7/10</span>
+              <span class="year">2017</span>
+              <span class="duration">3 Seasons</span>
+            </div>
+            <button class="watch-btn" onclick="window.open('https://www.youtube.com/watch?v=rrwycJ08PSA','_blank')">Watch Now</button>
+          </div>
+        </div>
+      </div>
+      <div class="movie-card">
+        <div class="card-inner">
+          <div class="card-front">
+            <img src="s.jpg" alt="Bridgerton" />
+            <div class="card-overlay">
+           
+            </div>
+          </div>
+          <div class="card-back">
+            <h3>Squid Game 3</h3>
+            <p class="movie-description">playing  game to win money</p>
+            <div class="movie-info">
+              <span class="rating">⭐ 8.3/10</span>
+              <span class="year">2020</span>
+              <span class="duration">2 Seasons</span>
+            </div>
+            <button class="watch-btn" onclick="window.open('https://www.youtube.com/watch?v=oqxAJKy0ii4','_blank')">Watch Now</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+      
+
+  </section>
+  <button class="btn-secondary" onclick="window.location.href='tvshow.html'">Go to next page</button>
+
+
+  <script src="index.js"></script>
+</body>
+</html>

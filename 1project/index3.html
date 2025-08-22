@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #main{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            width: 100vw;
+        }
+        form{
+            display: flex;
+            flex-direction: column;
+        }
+        input{
+            width: 300px;
+            height: 30px;
+            margin: 10px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+        button{
+            width: 100px;
+            height: 30px;
+            margin: 10px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+        .card{
+           max-width: 500px; 
+            height: 300px;
+            
+            border-radius: 15px;
+            border: 1px solid #ccc;
+            padding: 20px;
+        }
+        .profile{
+           width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            
+            padding: 10px;
+        }
+        .profile img{
+            width: 100%;
+            height: 100%;
+            border-radius: 50%;
+        }
+        .card p{
+            font-size: 15px;
+            margin: 10px;
+        }
+        .card h3{
+            font-size: 20px;
+            margin: 10px;
+        }
+        .card h5{
+            font-size: 15px;
+            margin: 10px;
+        }
+    </style>
+</head>
+
+<body> 
+    <div id="main">
+        <form action="">
+        <input type="text" placeholder="Enter your name">
+        <input type="text" placeholder="Enter your email">        
+        <input type="text" placeholder="profile picture">
+        <input type="submit">
+        </form>
+        
+        <button class="btn-secondary" onclick="window.location.href='index.html'">Submit</button>
+        <script>
+
+            form = document.querySelector("form");
+            main = document.querySelector("#main");
+    
+            form.addEventListener("submit", function(dets){
+                dets.preventDefault();
+                let card = document.createElement("div");
+                card.cardList.add("card");
+                let profile = document.createElement("div");
+                profile.classList.add("profile");
+                let img = document.createElement("img");
+                img.setAttribute("src", "1.jpg");
+                let h3 = document.createElement("h3");
+                h3.textContent = "DEV PATEL";
+                let h5 = document.createElement("h5");
+                h5.textContent = "WEB DEVLOPER";
+                let p = document.createElement("p");
+                p.textContent = "im dev patel hsnjvnajdnva  uhsukjejf njf snf un";
+                profile.appendChild(img);
+    
+                card.appendChild(profile);
+                card.appendChild(h3);
+                card.appendChild(h5);
+                card.appendChild(p);
+                main.appendChild(card);
+                console.log(card);
+            });
+        </script>
+    
+
+    
+        <script>
+            const form = document.querySelector("form");
+            const main = document.querySelector("#main");
+    
+            form.addEventListener("submit", function(event){
+                event.preventDefault();
+                
+                // Get form values
+                const name = form.querySelector('input[placeholder="Enter your name"]').value;
+                const email = form.querySelector('input[placeholder="Enter your email"]').value;
+                const age = form.querySelector('input[placeholder="Enter your age"]').value;
+                const profilePic = form.querySelector('input[placeholder="profile picture"]').value || "1.jpg";
+                
+                // Create card
+                let card = document.createElement("div");
+                card.classList.add("card");
+                
+                // Create profile section
+                let profile = document.createElement("div");
+                profile.classList.add("profile");
+                let img = document.createElement("img");
+                img.setAttribute("src", profilePic);
+                
+                // Create content
+                let h3 = document.createElement("h3");
+                h3.textContent = name || "DEV PATEL";
+                let h5 = document.createElement("h5");
+                h5.textContent = "WEB DEVELOPER";
+                let p = document.createElement("p");
+                p.textContent = `Email: ${email} | Age: ${age}`;
+                
+                // Assemble card
+                profile.appendChild(img);
+                card.appendChild(profile);
+                card.appendChild(h3);
+                card.appendChild(h5);
+                card.appendChild(p);
+                
+                // Add to main
+                main.appendChild(card);
+                
+                // Clear form
+                form.reset();
+            });
+        </script>
+</body>
+</html>

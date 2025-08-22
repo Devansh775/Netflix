@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Netflix Clone</title>
+  <link rel="stylesheet" href="style1.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">NETFLIX</div>
+    <div class="mobile-menu-toggle" onclick="toggleMobileMenu()">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="tvshow.html">TV Shows</a></li>
+        <li><a href="#movies">Movies</a></li>
+        <li><a href="#new">New & Popular</a></li>
+        <li><a href="#list">My List</a></li>
+      </ul>
+    </nav>
+    <div class="nav-right">
+      <div class="search-icon">🔍</div>
+      <div class="profile">👤</div>
+    </div>
+  </header>
+
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <h1>TMKOC</h1>
+      <p> is now streaming</p>
+      <div class="hero-buttons">
+        <button class="btn-primary">Watch Now</button>
+        
+      </div>
+    </div>
+  </section>
+
+  <section class="movies" id="movies">
+    <h2>Trending Now</h2>
+    <div class="movie-grid">
+      <div class="movie-card">
+        <div class="card-inner">
+          <div class="card-front">
+            <img src="k.jpg" alt="Stranger Things" />
+            <div class="card-overlay">
+             
+            </div>
+          </div>
+          <div class="card-back">
+            <h3>Kapil Show</h3>
+            <p class="movie-description">: A laughter-packed comedy talk show where celebrities join for fun-filled conversations.</p>
+            <div class="movie-info">
+              <span class="rating">⭐ 8.7/10</span>
+              <span class="year">2023</span>
+              <span class="duration">2 Seasons</span>
+            </div>
+            <button class="watch-btn" onclick="window.open('https://youtu.be/Kowpx5f-bqQ?si=dvYBzJ4t--6S6cJm')">Watch Now</button>
+          </div>
+        </div>
+      </div>
+      
+      <div class="movie-card">
+        <div class="card-inner">
+          <div class="card-front">
+            <img src="i.jpg" alt="Wednesday" />
+            <div class="card-overlay">
+           
+            </div>
+          </div>
+          <div class="card-back">
+            <h3>Indian idol</h3>
+            <p class="movie-description"> A popular singing competition that discovers and nurtures musical talent from across India.</p>
+            <div class="movie-info">
+              <span class="rating">⭐ 8.1/10</span>
+              <span class="year">20017</span>
+              <span class="duration">5 Season</span>
+            </div>
+            
+            <button class="watch-btn" onclick="window.open('https://youtu.be/UZIcc6Wt4lw?si=wxqrm40yPiVg1Tnl')">Watch Now</button>
+          </div>
+        </div>
+      </div>
+                  
+      
+      <div class="movie-card">
+        <div class="card-inner">
+          <div class="card-front">
+            <img src="tt.jpg" alt="Money Heist" />
+            <div class="card-overlay">
+              
+            </div>
+          </div>
+          <div class="card-back">
+            <h3>TMKOC</h3>
+            <p class="movie-description"> A light-hearted sitcom showcasing unity and humor in a diverse housing society..</p>
+            <div class="movie-info">
+              <span class="rating">⭐ 8.2/10</span>
+              <span class="year">2007</span>
+              <span class="duration">1 Seasons</span>
+            </div>
+            <button class="watch-btn" onclick="window.open('https://youtu.be/qHTWUg2Am9k?si=ttx3uN0K8C-M6n57')">Watch Now</button>
+          </div>
+        </div>
+      </div>
+      <div class="movie-card">
+        <div class="card-inner">
+          <div class="card-front">
+            <img src="b.jpg" alt="Wednesday" />
+            <div class="card-overlay">
+           
+            </div>
+          </div>
+          <div class="card-back">
+            <h3>BIG BOSS</h3>
+            <p class="movie-description"> A reality show where contestants live together under constant surveillance, full of drama and twists.</p>
+            <div class="movie-info">
+              <span class="rating">⭐ 8.1/10</span>
+              <span class="year">2019</span>
+              <span class="duration">15Season</span>
+            </div>
+            
+            <button class="watch-btn" onclick="window.open('https://youtu.be/1Vq5LOrIygM?si=-L-ogQi-HqTSCbWu')">Watch Now</button>
+          </div>
+        </div>
+      </div>
+      
+      
+      <div class="movie-card">
+        <div class="card-inner">
+          <div class="card-front">
+            <img src="bb.jpg".jpg" alt="Dark" />
+            <div class="card-overlay">
+            
+            </div>
+          </div>
+          <div class="card-back">
+            <h3>Bal Veer</h3>
+            <p class="movie-description"> A fantasy adventure series where a boy with magical powers fights evil to protect children.</p>
+            <div class="movie-info">
+              <span class="rating">⭐ 8.7/10</span>
+              <span class="year">2019</span>
+              <span class="duration">3 Seasons</span>
+            </div>
+            <button class="watch-btn" onclick="window.open('https://youtu.be/ld4gXeamaYg?si=yKCX7h1BTHK_pleV')">Watch Now</button>
+          </div>
+        </div>
+      </div>
+      <div class="movie-card">
+        <div class="card-inner">
+          <div class="card-front">
+            <img src="te.jpg" alt="Bridgerton" />
+            <div class="card-overlay">
+           
+            </div>
+          </div>
+          <div class="card-back">
+            <h3>Tenali Rama</h3>
+            <p class="movie-description"> A witty historical comedy-drama about the legendary court jester and poet Tenali Raman.</p>
+            <div class="movie-info">
+              <span class="rating">⭐ 8.3/10</span>
+              <span class="year">2023</span>
+              <span class="duration">1 Seasons</span>
+            </div>
+            <button class="watch-btn" onclick="window.open('https://youtu.be/sOyhPCUCfBE?si=Q0PhZO6l-cyy0oFF')">Watch Now</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+      
+
+  </section>
+  <button class="btn-secondary" onclick="window.location.href='index.html'">Go to 1 page</button>
+
+  <script src="index.js"></script>
+</body>
+</html>
